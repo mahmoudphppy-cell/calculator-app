@@ -1,9 +1,9 @@
 plugins { id 'com.android.application' }
 android {
-    namespace "com.mahmoud.calculator"
+    namespace "com.example.calculator"
     compileSdk 34
     defaultConfig {
-        applicationId "com.mahmoud.calculator"
+        applicationId "com.example.calculator"
         minSdk 23
         targetSdk 34
         versionCode 1
