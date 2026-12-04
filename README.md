@@ -1,6 +1,6 @@
 # آلة حاسبة
 
-تطبيق آلة حاسبة بسيط
+تطبيق أندرويد.
 
 ## البناء
 الريبو فيه GitHub Actions جاهز: افتح Actions ← build ← Run workflow،

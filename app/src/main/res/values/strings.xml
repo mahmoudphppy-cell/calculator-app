@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">آلة حاسبة</string>
-    <string name="first_screen">شاشة آلة حاسبة عادية</string>
+    <string name="first_screen">آلة حاسبة</string>
 </resources>
