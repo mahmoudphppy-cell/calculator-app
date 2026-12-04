@@ -5,6 +5,8 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Stack;
 
 public class MainActivity extends AppCompatActivity {
@@ -83,24 +85,15 @@ public class MainActivity extends AppCompatActivity {
  tvDisplay.setText(expression.toString());
  }
 
- private String evaluate(String expression) {
- // Using a simple stack-based evaluator for basic arithmetic
- // Note: This is a simplified evaluator. For complex cases, consider a library.
- // Here we implement basic precedence for +, -, *, /
-
- // Replace variables if any (none here)
- String expr = expression.toString();
-
- // Tokenize
- java.util.List<String> tokens = new java.util.ArrayList<>();
+ private String evaluate(String expr) {
+ List<String> tokens = new ArrayList<>();
  java.util.Scanner scanner = new java.util.Scanner(expr);
  scanner.useDelimiter("(?=[-+*/()])|(?<=[-+*/()])");
  while (scanner.hasNext()) {
  tokens.add(scanner.next());
  }
 
- // Convert to RPN (Shunting-yard algorithm)
- java.util.List<String> rpn = new java.util.ArrayList<>();
+ List<String> rpn = new ArrayList<>();
  Stack<String> ops = new Stack<>();
 
  for (String token : tokens) {
@@ -112,7 +105,7 @@ public class MainActivity extends AppCompatActivity {
  while (!ops.isEmpty() && !ops.peek().equals("(")) {
  rpn.add(ops.pop());
  }
- if (!ops.isEmpty()) ops.pop(); // Pop the (
+ if (!ops.isEmpty()) ops.pop();
  } else {
  while (!ops.isEmpty() && precedence(ops.peek()) >= precedence(token)) {
  rpn.add(ops.pop());
@@ -125,7 +118,6 @@ public class MainActivity extends AppCompatActivity {
  rpn.add(ops.pop());
  }
 
- // Evaluate RPN
  Stack<Double> stack = new Stack<>();
  for (String token : rpn) {
  if (isNumber(token)) {
@@ -143,7 +135,6 @@ public class MainActivity extends AppCompatActivity {
  }
 
  double result = stack.pop();
- // Format to remove trailing zeros
  if (result == (long) result)
  return String.valueOf((long) result);
  else
