@@ -1,5 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">آلة حاسبة</string>
-    <string name="first_screen">شاشة فيها عرض للرقم وأزرار الأرقام والعمليات الحسابية (+ - * / =)</string>
+ <string name="app_name">آلة حاسبة</string>
 </resources>
