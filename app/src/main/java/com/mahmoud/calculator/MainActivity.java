@@ -78,7 +78,6 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
  }
 
  private double evaluate(String expression) {
- // Simple evaluator for single operation
  String[] parts = expression.split("[+\\-*/]");
  if (parts.length != 2) return 0;
  double a = Double.parseDouble(parts[0]);
