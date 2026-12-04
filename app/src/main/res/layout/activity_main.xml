@@ -1,54 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-android:layout_width="match_parent"
-android:layout_height="match_parent"
-android:orientation="vertical"
-android:gravity="center"
-android:padding="16dp"
-android:background="#121212">
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#0b0f14">
 
-<EditText
-android:id="@+id/display"
-android:layout_width="match_parent"
-android:layout_height="wrap_content"
-android:inputType="numberDecimal"
-android:gravity="end"
-android:textSize="32sp"
-android:padding="16dp"
-android:background="#1e1e1e"
-android:textColor="#ffffff"
-android:layout_marginBottom="16dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textColor="#e6edf3"
+        android:textSize="28sp"
+        android:textStyle="bold" />
 
-<GridLayout
-android:layout_width="match_parent"
-android:layout_height="wrap_content"
-android:columnCount="4"
-android:rowCount="5">
-
-<Button android:text="C" android:onClick="onClear" android:textColor="#ff5252" android:backgroundTint="#1e1e1e" />
-<Button android:text="(" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text=")" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="/" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-
-<Button android:text="7" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="8" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="9" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="*" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-
-<Button android:text="4" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="5" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="6" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="-" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-
-<Button android:text="1" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="2" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="3" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="+" android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-
-<Button android:text="0" android:onClick="onInput" android:layout_columnSpan="2" android:backgroundTint="#1e1e1e" />
-<Button android:text="." android:onClick="onInput" android:textColor="#ffffff" android:backgroundTint="#1e1e1e" />
-<Button android:text="=" android:onClick="onCalculate" android:textColor="#00e676" android:backgroundTint="#1e1e1e" />
-
-</GridLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/first_screen"
+        android:textColor="#8b9aab"
+        android:textSize="15sp"
+        android:gravity="center" />
 
 </LinearLayout>
