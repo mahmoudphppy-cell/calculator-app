@@ -5,15 +5,12 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
-import java.util.ArrayList;
-import java.util.List;
 import java.util.Stack;
 
 public class MainActivity extends AppCompatActivity {
 
  private TextView tvDisplay;
  private StringBuilder expression = new StringBuilder();
- private boolean isNewNumber = true;
 
  @Override
  protected void onCreate(Bundle savedInstanceState) {
@@ -54,7 +51,6 @@ public class MainActivity extends AppCompatActivity {
  private void handleInput(String input) {
  if (input.equals("C")) {
  expression.setLength(0);
- isNewNumber = true;
  tvDisplay.setText("0");
  return;
  }
@@ -65,35 +61,26 @@ public class MainActivity extends AppCompatActivity {
  tvDisplay.setText(result);
  expression.setLength(0);
  expression.append(result);
- isNewNumber = true;
  } catch (Exception e) {
  tvDisplay.setText("Error");
  expression.setLength(0);
- isNewNumber = true;
  }
- return;
- }
-
- // Handle numbers and operators
- if (isNewNumber && (input.equals("+") || input.equals("-") || input.equals("*") || input.equals("/"))) {
- // Do nothing if operator is at start
  return;
  }
 
  expression.append(input);
- isNewNumber = false;
  tvDisplay.setText(expression.toString());
  }
 
  private String evaluate(String expr) {
- List<String> tokens = new ArrayList<>();
+ java.util.List<String> tokens = new java.util.ArrayList<>();
  java.util.Scanner scanner = new java.util.Scanner(expr);
  scanner.useDelimiter("(?=[-+*/()])|(?<=[-+*/()])");
  while (scanner.hasNext()) {
  tokens.add(scanner.next());
  }
 
- List<String> rpn = new ArrayList<>();
+ java.util.List<String> rpn = new java.util.ArrayList<>();
  Stack<String> ops = new Stack<>();
 
  for (String token : tokens) {
