@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">آلة حاسبة</string>
-    <string name="first_screen">شاشة عرض للأرقام والعمليات، مع أزرار الأرقام (0-9) والعمليات الأساسية (+, -, *, /) وزر يساوي (=) وزر مسح (C). تصميم بسيط وواضح.</string>
+    <string name="first_screen">شاشة عرض الأرقام والعمليات الحسابية</string>
 </resources>

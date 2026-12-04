@@ -1,9 +1,9 @@
 plugins { id 'com.android.application' }
 android {
-    namespace "com.mahmoudphppy.cell.calculator"
+    namespace "com.example.calculator"
     compileSdk 34
     defaultConfig {
-        applicationId "com.mahmoudphppy.cell.calculator"
+        applicationId "com.example.calculator"
         minSdk 23
         targetSdk 34
         versionCode 1
